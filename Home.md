@@ -107,3 +107,8 @@ $npx playwright test --ui
 ```
 /web-nodejs  implement web app that use requirement from @requirements/register.md  
 ```
+
+Prompt 2
+```
+/ui-test-playwright Create test cases from @requirements/register.md  
+```
